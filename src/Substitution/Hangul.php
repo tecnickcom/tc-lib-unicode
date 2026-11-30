@@ -159,7 +159,7 @@ final class Hangul
     {
         $lIndex = $lChar - HangulData::LBASE;
         $vIndex = $vChar - HangulData::VBASE;
-        return HangulData::SBASE + ($lIndex * HangulData::NCOUNT) + ($vIndex * HangulData::TCOUNT);
+        return (int) (HangulData::SBASE + ($lIndex * HangulData::NCOUNT) + ($vIndex * HangulData::TCOUNT));
     }
 
     /**

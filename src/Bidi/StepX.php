@@ -132,10 +132,7 @@ class StepX
         $lastKey = \array_key_last($this->dss);
         assert($lastKey !== null, 'Expected at least one directional stack entry');
 
-        $item = $this->dss[$lastKey] ?? null;
-        assert($item !== null, 'Expected directional stack entry at the last key');
-
-        return $item;
+        return $this->dss[$lastKey];
     }
 
     protected function popDss(): void

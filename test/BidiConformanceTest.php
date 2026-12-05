@@ -3,7 +3,6 @@
 /**
  * BidiConformanceTest.php
  *
- * @since     2026-08-06
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>
@@ -29,7 +28,6 @@ use PHPUnit\Framework\TestCase;
  * The data file is downloaded by "make ucd" into target/ucd/<version>/; the test is
  * skipped when it is not available.
  *
- * @since     2026-08-06
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>

@@ -1,6 +1,5 @@
 # Makefile
 #
-# @since       2015-07-13
 # @category    Library
 # @package     Unicode
 # @author      Nicola Asuni <info@tecnick.com>

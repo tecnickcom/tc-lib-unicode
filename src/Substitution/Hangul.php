@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * Hangul.php
  *
- * @since     2026-04-30
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>
@@ -37,7 +36,6 @@ use Com\Tecnick\Unicode\Data\Hangul as HangulData;
  *
  * The other codepoints are returned unchanged.
  *
- * @since     2026-04-30
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>

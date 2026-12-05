@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * index.php
  *
- * @since     2011-05-23
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>

@@ -3,7 +3,6 @@
 /**
  * StepXtenTest.php
  *
- * @since     2011-05-23
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use PHPUnit\Framework\TestCase;
 /**
  * Bidi StepXten test
  *
- * @since     2011-05-23
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>

@@ -3,7 +3,6 @@
 /**
  * ThaiTest.php
  *
- * @since     2026-04-30
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use Test\TestUtil;
 /**
  * Thai substitution test
  *
- * @since     2026-04-30
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>

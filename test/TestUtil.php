@@ -3,7 +3,6 @@
 /**
  * TestUtil.php
  *
- * @since     2020-12-19
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use PHPUnit\Framework\TestCase;
 /**
  * Base class of the test cases
  *
- * @since     2020-12-19
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>

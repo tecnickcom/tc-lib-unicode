@@ -3,7 +3,6 @@
 /**
  * TextDirectionTest.php
  *
- * @since     2026-07-17
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>
@@ -22,7 +21,6 @@ use Com\Tecnick\Unicode\TextDirection;
 /**
  * TextDirection enum test
  *
- * @since     2026-07-17
  * @category  Library
  * @package   Unicode
  * @author    Nicola Asuni <info@tecnick.com>

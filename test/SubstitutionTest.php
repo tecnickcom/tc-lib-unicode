@@ -15,6 +15,7 @@
 
 namespace Test;
 
+use Com\Tecnick\Unicode\Data\ScriptRanges;
 use Com\Tecnick\Unicode\Substitution;
 use PHPUnit\Framework\Attributes\DataProvider;
 
@@ -170,6 +171,60 @@ class SubstitutionTest extends TestUtil
                 [0x1100, 0x1161, 0x11A8],
                 [0xAC01],
             ],
+
+            // Highest codepoint below MIN_HANDLED: returned unchanged
+            'below_min_handled' => [
+                [0x41, 0x08FF],
+                [0x41, 0x08FF],
+            ],
+        ];
+    }
+
+    /**
+     * MIN_HANDLED is not above the start of any handled script range.
+     */
+    public function testMinHandledCoversAllRanges(): void
+    {
+        foreach ([
+            ScriptRanges::THAI,
+            ScriptRanges::DEVANAGARI,
+            ScriptRanges::HANGUL_JAMO,
+            ScriptRanges::HANGUL_JAMO_EXT_A,
+            ScriptRanges::HANGUL_JAMO_EXT_B,
+        ] as $range) {
+            $this->assertLessThanOrEqual($range[0], Substitution::MIN_HANDLED);
+        }
+    }
+
+    /**
+     * Codepoints at the edges of the handled ranges, next to text the handlers change.
+     *
+     * @param array<int, int> $input
+     * @param array<int, int> $expected
+     */
+    #[DataProvider('rangeBoundaryDataProvider')]
+    public function testRangeBoundaries(array $input, array $expected): void
+    {
+        $this->assertSame($expected, $this->getTestObject()->replaceChars($input));
+    }
+
+    /**
+     * @return array<string, array{0: array<int, int>, 1: array<int, int>}>
+     */
+    public static function rangeBoundaryDataProvider(): array
+    {
+        return [
+            'devanagari first' => [
+                [0x0900, 0x0915, 0x093F],
+                [0x0900, 0x093F, 0x0915],
+            ],
+            'devanagari last' => [
+                [0x0915, 0x093F, 0x097F],
+                [0x093F, 0x0915, 0x097F],
+            ],
+            'hangul jamo first' => [[0x1100, 0x1161], [0xAC00]],
+            'hangul jamo ext a first' => [[0xA960, 0x1100, 0x1161], [0xA960, 0xAC00]],
+            'hangul jamo ext b first' => [[0x1100, 0x1161, 0xD7B0], [0xAC00, 0xD7B0]],
         ];
     }
 }

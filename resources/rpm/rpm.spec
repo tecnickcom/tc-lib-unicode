@@ -16,7 +16,7 @@ BuildArch: noarch
 
 Requires:  php(language) >= 8.2.0
 Requires:  php-composer(%{c_vendor}/tc-lib-unicode-data) < 4.0.0
-Requires:  php-composer(%{c_vendor}/tc-lib-unicode-data) >= 3.1.9
+Requires:  php-composer(%{c_vendor}/tc-lib-unicode-data) >= 3.1.10
 Requires:  php-ctype
 Requires:  php-mbstring
 Requires:  php-pcre

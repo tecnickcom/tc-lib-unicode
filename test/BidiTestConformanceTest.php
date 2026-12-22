@@ -50,7 +50,7 @@ class BidiTestConformanceTest extends TestCase
     /**
      * A representative codepoint for each bidi class of field 0 of the data file.
      */
-    private const CHARMAP = [
+    private const array CHARMAP = [
         'L' => 0x0061,
         'R' => 0x05D0,
         'AL' => 0x0627,
@@ -79,7 +79,7 @@ class BidiTestConformanceTest extends TestCase
     /**
      * Paragraph direction of the bitset of field 1 of the data file.
      */
-    private const DIRECTION = [
+    private const array DIRECTION = [
         1 => 'auto',
         2 => 'L',
         4 => 'R',
@@ -88,7 +88,7 @@ class BidiTestConformanceTest extends TestCase
     /**
      * Maximum number of unexpected failures reported by the assertion message.
      */
-    private const MAX_REPORTED = 10;
+    private const int MAX_REPORTED = 10;
 
     /**
      * The representative codepoints have to carry the bidi class they stand for, or the

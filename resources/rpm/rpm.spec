@@ -14,9 +14,9 @@ URL:       https://github.com/%{gh_owner}/%{gh_project}
 
 BuildArch: noarch
 
-Requires:  php(language) >= 8.2.0
+Requires:  php(language) >= 8.3.0
 Requires:  php-composer(%{c_vendor}/tc-lib-unicode-data) < 4.0.0
-Requires:  php-composer(%{c_vendor}/tc-lib-unicode-data) >= 3.1.10
+Requires:  php-composer(%{c_vendor}/tc-lib-unicode-data) >= 3.2.0
 Requires:  php-ctype
 Requires:  php-mbstring
 Requires:  php-pcre

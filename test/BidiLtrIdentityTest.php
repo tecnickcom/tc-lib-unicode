@@ -72,6 +72,7 @@ class BidiLtrIdentityTest extends TestUtil
         $bidi = new class(null, null, $ordarr, $forcedir, true, $keepbreaks) extends Bidi {
             public bool $processed = false;
 
+            #[\Override]
             protected function process(bool $shaping, bool $keepbreaks = false): void
             {
                 $this->processed = true;

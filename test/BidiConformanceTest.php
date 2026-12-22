@@ -40,7 +40,7 @@ class BidiConformanceTest extends TestCase
     /**
      * Paragraph direction of field 1 of the data file.
      */
-    private const DIRECTION = [
+    private const array DIRECTION = [
         '0' => 'L',
         '1' => 'R',
         '2' => '',
@@ -52,12 +52,12 @@ class BidiConformanceTest extends TestCase
      *
      * @var array<string, string>
      */
-    private const KNOWN_FAILURES = [];
+    private const array KNOWN_FAILURES = [];
 
     /**
      * Maximum number of unexpected failures reported by the assertion message.
      */
-    private const MAX_REPORTED = 10;
+    private const int MAX_REPORTED = 10;
 
     public function testBidiCharacterTest(): void
     {
